@@ -4,8 +4,8 @@
 
 import cytoscape from 'cytoscape';
 import fcose from 'cytoscape-fcose';
-import { FACTORY_GRAPH_STYLES } from './factory-graph.styles.js';
-import { LAYOUT_CONFIG } from './layout-config.js';
+import { FACTORY_GRAPH_STYLES } from '../styles/factory-graph.styles.js';
+import { LAYOUT_CONFIG } from '../config/layout-config.js';
 
 // Register the fcose layout extension
 cytoscape.use(fcose);
